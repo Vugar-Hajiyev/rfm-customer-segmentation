@@ -158,4 +158,4 @@ rfm-customer-segmentation/
 
 **Vugar Hajiyev** · Data Analyst · Baku, Azerbaijan  
 [LinkedIn](https://www.linkedin.com/in/vugar-hajiyev-a49a1a205/) · [GitHub](https://github.com/Vugar-Hajiyev)  
-`Oracle SQL` · `PostgreSQL` · `BigQuery` · `Python` · `Power BI`
+`Oracle SQL` · `PostgreSQL` · `BigQuery` · `Python` · `Power BI` · `DAX`
