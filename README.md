@@ -43,7 +43,7 @@ Live BigQuery connection
 
 ## SQL Pipeline
 
-The pipeline consists of 5 sequential steps, each building on the previous:
+The pipeline consists of 6 sequential steps, each building on the previous:
 
 | Step | Object               | Type  | Description                                                               |
 | ---- | -------------------- | ----- | ------------------------------------------------------------------------- |
@@ -52,7 +52,7 @@ The pipeline consists of 5 sequential steps, each building on the previous:
 | 3    | `rfm_scores`         | VIEW  | NTILE(10) decile scoring per RFM dimension                                |
 | 4    | `rfm_total_scores`   | VIEW  | Composite score (r_score + f_score + m_score, max = 30)                   |
 | 5    | `rfm_segments_final` | TABLE | CASE WHEN segment classification, BI-ready output                         |
-| 5    | `monthly_revenue`    | VIEW  | Monthly revenue aggregation for trend analysis                            |
+| 6    | `monthly_revenue`    | VIEW  | Monthly revenue aggregation for trend analysis                            |
 
 ### Key SQL Techniques
 
@@ -136,7 +136,7 @@ The Monthly Revenue Trend shows three consecutive months of decline (August → 
 ## How to Reproduce
 
 1. Upload monthly CSV files to Google BigQuery as separate tables (`sales202501` … `sales202512`)
-2. Run SQL scripts in order: Step 1 → Step 5
+2. Run SQL scripts in order: Step 1 → Step 6
 3. Open Power BI Desktop → Get Data → Google BigQuery
 4. Connect to `rfm_segments_final` and `monthly_revenue` views
 5. Recreate visuals using `rfm_segment`, `monetary`, `recency`, `frequency` fields
@@ -148,7 +148,7 @@ The Monthly Revenue Trend shows three consecutive months of decline (August → 
 ```
 rfm-customer-segmentation/
 ├── README.md
-├── rfm_pipeline.sql        ← Full GoogleSQL pipeline (Steps 1–5)
+├── rfm_pipeline.sql        ← Full GoogleSQL pipeline (Steps 1–6)
 ├── dashboard_screenshot.png
 ```
 
@@ -158,4 +158,4 @@ rfm-customer-segmentation/
 
 **Vugar Hajiyev** · Data Analyst · Baku, Azerbaijan  
 [LinkedIn](https://www.linkedin.com/in/vugar-hajiyev-a49a1a205/) · [GitHub](https://github.com/Vugar-Hajiyev)  
-`Oracle SQL` · `PostgreSQL` · `BigQuery` · `Python` · `Power BI` · `DAX`
+`Oracle SQL` · `PostgreSQL` · `BigQuery` · `Python` · `Power BI`
